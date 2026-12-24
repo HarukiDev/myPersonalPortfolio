@@ -1,5 +1,22 @@
 [
   {
+    "name": "Elysia Slasher",
+    "info": "Web game, 2026",
+    "image": "/projects/elysia-slasher.webp",
+    "url": "https://harukidev.github.io/Elysia-Slasher/"
+  },
+  {
+    "name": "Elysia Chat",
+    "info": "Web, AI chat, 2026",
+    "image": "/projects/elysia-chat.webp",
+    "url": "https://elysia-chat.jimmydragneel01.workers.dev/"
+  },
+  {
+    "name": "MBTKA, SPMB admission predictor",
+    "info": "Web, Machine Learning, 2026",
+    "image": "/projects/mbtka-spmb.webp"
+  },
+  {
     "name": "AITalentDNA Website",
     "info": "Web, 2024",
     "image": "/projects/aitalentdna-website.webp"

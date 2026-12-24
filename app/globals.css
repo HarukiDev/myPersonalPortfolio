@@ -1610,3 +1610,36 @@ html.locked body {
 	border-color: var(--blue);
 	color: #111;
 }
+
+/* Kartu project yang punya url: seluruh kartu bisa diklik + tanda Live demo */
+.card {
+	position: relative;
+}
+.card h3 a {
+	color: inherit;
+	text-decoration: none;
+}
+.card h3 a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+}
+.card h3 a:focus-visible::after {
+	outline: 2px solid var(--blue);
+	outline-offset: 6px;
+	border-radius: 14px;
+}
+.card .demo {
+	position: absolute;
+	top: 10px;
+	left: 10px;
+	padding: 4px 10px;
+	border-radius: 999px;
+	background: var(--blue);
+	color: #111;
+	font-size: 0.75rem;
+	font-weight: 600;
+	line-height: 1.4;
+	pointer-events: none;
+}

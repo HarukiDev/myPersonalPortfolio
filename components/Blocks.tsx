@@ -11,12 +11,13 @@ export function Marquee({ text, reverse = false }: { text: string; reverse?: boo
   );
 }
 
-export function ProjectCard({ name, info, image }: Project) {
+export function ProjectCard({ name, info, image, url }: Project) {
   return (
     <article className="card">
       <div>{image ? <img src={image} alt={name} loading="lazy" decoding="async" /> : <b>{name[0]}</b>}</div>
-      <h3>{name}</h3>
+      <h3>{url ? <a href={url} target="_blank" rel="noopener noreferrer">{name}</a> : name}</h3>
       <p>{info}</p>
+      {url && <span className="demo" aria-hidden>Live demo</span>}
     </article>
   );
 }
