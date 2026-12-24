@@ -1,0 +1,207 @@
+.hero3d {
+	position: relative;
+	height: 100svh;
+	overflow: hidden;
+	perspective: 900px;
+}
+.hero3d canvas {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+}
+.hero3d .mark {
+	position: absolute;
+	top: 22svh;
+	left: 0;
+	right: 0;
+	height: min(56svh, 90vw);
+	width: auto;
+	aspect-ratio: 50/62;
+	margin: 0 auto;
+	visibility: hidden;
+}
+.wall {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 2svh;
+	rotate: -6deg;
+	scale: 1.04;
+	-webkit-mask: linear-gradient(90deg, #0000, #000 12%, #000 88%, #0000);
+	mask: linear-gradient(90deg, #0000, #000 12%, #000 88%, #0000);
+}
+.wall > div {
+	display: flex;
+	justify-content: center;
+	gap: 16px;
+}
+.wall img {
+	flex: none;
+	height: 21svh;
+	aspect-ratio: 4/3;
+	object-fit: cover;
+	border-radius: 12px;
+}
+.curtain {
+	background: #000;
+}
+.loader {
+	color: var(--ink);
+	gap: 20px;
+	font-size: 1.2rem;
+}
+.draw {
+	width: 120px;
+	aspect-ratio: 50/62;
+}
+.draw svg {
+	width: 100%;
+	height: 100%;
+	overflow: visible;
+}
+.draw path {
+	fill: var(--blue);
+	stroke: var(--blue);
+	stroke-width: 0.6;
+}
+.nm {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	visibility: hidden;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	font:
+		700 min(22vw, 34svh)/1 Antonio,
+		Impact,
+		sans-serif;
+	text-transform: uppercase;
+}
+.nm span {
+	display: flex;
+	white-space: nowrap;
+}
+.nm i {
+	display: inline-block;
+	font-style: normal;
+	transition: color 0.2s;
+}
+.hero3d .idw {
+	position: absolute;
+	inset: 0;
+}
+.idw {
+	height: 100svh;
+	min-height: 560px;
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	perspective: 900px;
+	pointer-events: none;
+}
+.rig {
+	width: min(300px, 76vw, 40svh);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	transform-origin: 50% -10%;
+}
+.lanyard {
+	width: 100%;
+	overflow: visible;
+	margin-bottom: -16px;
+	position: relative;
+	z-index: 1;
+	filter: drop-shadow(0 8px 8px #0008);
+}
+.band {
+	fill: none;
+	stroke-linecap: butt;
+}
+.edge {
+	stroke: #8a5320;
+	stroke-width: 22;
+}
+.cloth {
+	stroke: var(--blue);
+	stroke-width: 18;
+}
+.stitch {
+	stroke: #0007;
+	stroke-width: 1;
+	stroke-dasharray: 5 4;
+}
+.metal {
+	fill: #b9bac4;
+	stroke: #fff8;
+}
+.clip-ring {
+	fill: none;
+	stroke: #d8d9e2;
+	stroke-width: 6;
+}
+.idc {
+	position: relative;
+	pointer-events: auto;
+	width: 100%;
+	padding: 34px 14px 26px;
+	border-radius: 20px;
+	background: #f5f5f0;
+	color: #111;
+	text-align: center;
+	box-shadow: 0 30px 60px #0009;
+	touch-action: pan-y;
+}
+.hole {
+	position: absolute;
+	top: 8px;
+	left: calc(50% - 9px);
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: #000;
+	border: 4px solid #b9bac4;
+}
+.rivet {
+	position: absolute;
+	bottom: 9px;
+	left: 12px;
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: #b9bac4;
+	box-shadow: inset 0 0 0 2px #777;
+}
+.rivet.r {
+	left: auto;
+	right: 12px;
+}
+.face {
+	height: 30svh;
+	border-radius: 12px;
+	overflow: hidden;
+	background: linear-gradient(var(--blue), #3a2410);
+}
+.face img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: top;
+}
+.idc strong {
+	display: block;
+	font:
+		700 2rem/1.3 Antonio,
+		sans-serif;
+	margin-top: 10px;
+}
+.idc span {
+	display: block;
+	font-size: 0.8rem;
+	line-height: 1.4;
+}

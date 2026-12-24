@@ -28,7 +28,7 @@ export function createLogoDust(cv: HTMLCanvasElement, mark: HTMLElement, logo: H
     c.drawImage(logo, 0, 0, w, h);
     const data = c.getImageData(0, 0, w, h).data;
     const step = Math.max(3, Math.sqrt((w * h) / 4500));
-    const left = mark.offsetLeft - w / 2, top = mark.offsetTop;
+    const left = mark.offsetLeft, top = mark.offsetTop;
     dots = [];
     for (let j = 0; j < h; j += step) for (let i = 0; i < w; i += step) {
       if (data[(Math.floor(j) * w + Math.floor(i)) * 4 + 3] >= 128) dots.push(makeDot(left + i, top + j, W, H));

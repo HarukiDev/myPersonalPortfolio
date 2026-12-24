@@ -17,7 +17,7 @@ export function ProjectCard({ name, info, image, url }: Project) {
       <div>{image ? <img src={image} alt={name} loading="lazy" decoding="async" /> : <b>{name[0]}</b>}</div>
       <h3>{url ? <a href={url} target="_blank" rel="noopener noreferrer">{name}</a> : name}</h3>
       <p>{info}</p>
-      {url && <span className="demo" aria-hidden>Live demo</span>}
+      {url && <span className="pointer-events-none absolute top-2.5 left-2.5 rounded-[999px] bg-(--blue) px-2.5 py-1 text-[0.75rem] leading-[1.4] font-semibold text-[#111]" aria-hidden>Live demo</span>}
     </article>
   );
 }

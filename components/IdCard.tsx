@@ -71,14 +71,14 @@ export default function IdCard({ show = true }: { show?: boolean }) {
           {[0, 1].map((i) => <path key={"c" + i} className="band cloth" d={`M${i ? 250 : 50} -40 L150 262`} />)}
           {[0, 1].map((i) => <path key={"s" + i} className="band stitch" d={`M${i ? 250 : 50} -40 L150 262`} />)}
           <rect x="136" y="252" width="28" height="22" rx="5" className="metal" />
-          <circle cx="150" cy="288" r="15" className="ring" />
+          <circle cx="150" cy="288" r="15" className="clip-ring" />
         </svg>
         <div className="idc">
           <i className="hole" />
           <div className="face"><img src="/me.webp" alt="Jimmy Maulana" draggable={false} /></div>
           <strong>Jimmy Maulana</strong><span>Web developer and UI/UX designer</span>
           <span>Business Support Staff at BNI</span>
-          <div className="dl">
+          <div className="dl mt-3.5 flex gap-2">
             <a href="/resume-jimmy-maulana.pdf" download>Resume</a>
             <a href="/cv-jimmy-maulana.pdf" download>CV</a>
           </div>

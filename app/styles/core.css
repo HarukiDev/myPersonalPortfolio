@@ -1,0 +1,265 @@
+:root {
+	--ink: #14161f;
+	--paper: #fff;
+	--mist: #f2f4fa;
+	--blue: #2f4bff;
+}
+body {
+	background: var(--paper);
+	color: var(--ink);
+	font:
+		18px/1.6 "Bricolage Grotesque",
+		sans-serif;
+	overflow-x: hidden;
+}
+button,
+input,
+textarea {
+	font: inherit;
+	color: inherit;
+}
+button {
+	background: none;
+	border: 0;
+	cursor: pointer;
+}
+h1 {
+	font-size: clamp(3.5rem, 13vw, 12rem);
+	line-height: 0.95;
+	letter-spacing: -0.03em;
+}
+h2 {
+	font-size: clamp(2.2rem, 6vw, 5rem);
+	line-height: 1.05;
+	margin-bottom: 32px;
+}
+.page {
+	position: relative;
+	z-index: 1;
+	background: var(--paper);
+}
+.hero,
+.sec {
+	min-height: 100svh;
+	padding: 110px 6vw;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+.sec {
+	overflow: hidden;
+}
+.mark {
+	width: 64px;
+	margin-bottom: 24px;
+}
+.btn {
+	align-self: flex-start;
+	background: var(--blue);
+	color: #fff;
+	padding: 14px 28px;
+	border-radius: 99px;
+	text-decoration: none;
+	margin-top: 24px;
+	transition: transform 0.3s;
+}
+.btn:hover {
+	transform: scale(1.07);
+}
+.curtain,
+.loader {
+	position: fixed;
+	inset: 0;
+	z-index: 50;
+}
+.curtain {
+	background: var(--mist);
+}
+.loader {
+	z-index: 51;
+	display: grid;
+	place-content: center;
+	justify-items: center;
+	gap: 24px;
+	font-size: 2.5rem;
+}
+.loader img {
+	width: 80px;
+}
+.nav {
+	position: fixed;
+	z-index: 20;
+	top: 0;
+	left: 0;
+	right: 0;
+	margin: auto;
+	max-width: 100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px 6vw;
+	transition: all 0.4s;
+}
+.nav img {
+	height: 40px;
+	display: block;
+}
+.nav nav {
+	display: flex;
+}
+.nav nav button {
+	position: relative;
+	padding: 8px 18px;
+}
+.nav nav span:last-child {
+	position: relative;
+}
+.pill {
+	position: absolute;
+	inset: 0;
+	background: #dfe4ff;
+	border-radius: 99px;
+}
+.stuck {
+	top: 12px;
+	max-width: 760px;
+	padding: 10px 20px;
+	border-radius: 99px;
+	background: #ffffffd9;
+	backdrop-filter: blur(12px);
+	box-shadow: 0 8px 30px #2f4bff22;
+}
+.progress {
+	position: absolute;
+	left: 24px;
+	right: 24px;
+	bottom: 0;
+	height: 2px;
+	background: var(--blue);
+	transform-origin: left;
+}
+.burger,
+.drawer {
+	display: none;
+}
+.marquee {
+	overflow: hidden;
+	background: var(--blue);
+	color: #fff;
+	font-size: 3rem;
+	padding: 16px 0;
+	white-space: nowrap;
+}
+.track {
+	display: flex;
+	width: max-content;
+}
+.about {
+	flex-direction: row;
+	align-items: center;
+	gap: 6vw;
+}
+.about > img {
+	width: min(360px, 80vw);
+	border-radius: 24px;
+}
+.rail {
+	display: flex;
+	gap: 32px;
+	width: max-content;
+}
+.card {
+	width: min(520px, 80vw);
+}
+.card > div {
+	height: min(340px, 45svh);
+	background: var(--mist);
+	border-radius: 20px;
+	overflow: hidden;
+}
+.card img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.5s;
+}
+.card:hover img {
+	transform: scale(1.1);
+}
+.row {
+	display: flex;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 24px 0;
+	border-bottom: 1px solid #dde1ee;
+	transition:
+		color 0.3s,
+		padding 0.3s;
+}
+.row:hover {
+	color: var(--blue);
+	padding-left: 16px;
+}
+form {
+	display: grid;
+	gap: 14px;
+	max-width: 560px;
+}
+input,
+textarea {
+	padding: 14px 18px;
+	border: 1px solid #cfd5e8;
+	border-radius: 14px;
+}
+.cursor {
+	position: fixed;
+	left: -8px;
+	top: -8px;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: #fff;
+	mix-blend-mode: difference;
+	pointer-events: none;
+	z-index: 60;
+}
+@media (max-width: 800px) {
+	.nav nav {
+		display: none;
+	}
+	.burger {
+		display: block;
+	}
+	.about {
+		flex-direction: column;
+	}
+	.drawer {
+		display: flex;
+		position: fixed;
+		top: 0;
+		bottom: 0;
+		right: 0;
+		width: 76vw;
+		background: var(--mist);
+		flex-direction: column;
+		justify-content: center;
+		align-items: flex-start;
+		padding: 32px;
+		gap: 12px;
+	}
+	.drawer button {
+		font-size: 2.4rem;
+		font-weight: 800;
+	}
+}
+@media (hover: none) {
+	.cursor {
+		display: none;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.rail {
+		flex-wrap: wrap;
+		width: auto;
+	}
+}

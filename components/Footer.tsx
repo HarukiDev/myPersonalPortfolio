@@ -6,10 +6,10 @@ export default function Footer() {
   return (
     <div className="fw"><footer>
       <h2>Got a project?</h2>
-      <div className="cols">
-        <nav>{nav.map((n) => <TransitionLink key={n} href={n === "home" ? "/" : `/${n}`}>{n}</TransitionLink>)}</nav>
+      <div className="flex flex-wrap gap-[10vw]">
+        <nav className="[display:grid]">{nav.map((n) => <TransitionLink key={n} href={n === "home" ? "/" : `/${n}`}>{n}</TransitionLink>)}</nav>
         <p>{contact.email}<br />{contact.phone}</p>
-        <nav>{Object.entries(socials).map(([name, url]) => <a key={name} href={url} target="_blank" rel="noopener">{name}</a>)}</nav>
+        <nav className="[display:grid]">{Object.entries(socials).map(([name, url]) => <a key={name} href={url} target="_blank" rel="noopener">{name}</a>)}</nav>
       </div>
       <a className="btn" href={contact.whatsapp} target="_blank" rel="noopener">Chat on WhatsApp</a>
       <FooterName text="JIMMY MAULANA" />

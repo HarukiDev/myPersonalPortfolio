@@ -39,7 +39,7 @@ export default function Hero({ images }: { images: string[] }) {
     };
     window.addEventListener("pointermove", move);
     window.addEventListener("resize", dust.build);
-    gsap.set(mark, { xPercent: -50, transformPerspective: 900 });
+    gsap.set(mark, { transformPerspective: 900 });
 
     if (calm()) setCard(true);
     else {
