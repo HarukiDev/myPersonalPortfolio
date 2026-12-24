@@ -1,0 +1,29 @@
+[
+  {
+    "heading": "Education",
+    "items": [
+      {
+        "title": "Master of Computer Science",
+        "meta": "2026",
+        "points": [
+          "Universitas Sriwijaya, in progress"
+        ]
+      },
+      {
+        "title": "Bachelor of Computer Science",
+        "meta": "2022 – 2026",
+        "points": [
+          "Universitas Sriwijaya, Informatics Engineering",
+          "Cum laude, GPA 3.97 / 4.00"
+        ]
+      },
+      {
+        "title": "SMA Negeri 2 Palembang",
+        "meta": "2019 – 2022",
+        "points": [
+          "Science major, average score 91.14"
+        ]
+      }
+    ]
+  }
+]

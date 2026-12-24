@@ -1,0 +1,47 @@
+[
+  {
+    "heading": "",
+    "items": [
+      {
+        "title": "Web design",
+        "meta": "01",
+        "points": [
+          "Layouts and design systems that fit your brand",
+          "Responsive screens for phone and laptop"
+        ]
+      },
+      {
+        "title": "UI/UX design",
+        "meta": "02",
+        "points": [
+          "User flows, wireframes and clickable prototypes",
+          "Web and mobile app interfaces"
+        ]
+      },
+      {
+        "title": "Web development",
+        "meta": "03",
+        "points": [
+          "Fast, responsive front ends with React and Next.js",
+          "Scroll and interaction animation with GSAP and Motion"
+        ]
+      },
+      {
+        "title": "Back end and cloud",
+        "meta": "04",
+        "points": [
+          "APIs and back-end apps on Google Cloud",
+          "Application deployment"
+        ]
+      },
+      {
+        "title": "Multimedia",
+        "meta": "05",
+        "points": [
+          "Social media templates and content editing",
+          "Event documentation and publication"
+        ]
+      }
+    ]
+  }
+]

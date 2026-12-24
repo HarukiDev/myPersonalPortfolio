@@ -1,0 +1,73 @@
+[
+  {
+    "heading": "Awards",
+    "items": [
+      {
+        "title": "Competitions",
+        "meta": "3",
+        "points": [
+          "2nd place, Web Development, Srifoton · 2024",
+          "3rd place, Application Design, PTQ · 2024",
+          "3rd place, Competitive Programming, IFFEST · 2023"
+        ]
+      },
+      {
+        "title": "Organization",
+        "meta": "2",
+        "points": [
+          "Staff of the Month Global, HMIF · 2023",
+          "Staff of the Month, Kominfo Multimedia · 2023"
+        ]
+      },
+      {
+        "title": "Academic",
+        "meta": "2",
+        "points": [
+          "Best Video, Computer Architecture Project · 2023",
+          "3rd in class ranking, SMA Negeri 2 Palembang · 2022"
+        ]
+      }
+    ]
+  },
+  {
+    "heading": "Services",
+    "items": [
+      {
+        "title": "Web design",
+        "meta": "01",
+        "points": [
+          "Friendly designs that connect with your audience",
+          "Consistent colour, type and spacing across every page",
+          "Layouts that work on phones first"
+        ]
+      },
+      {
+        "title": "Web development",
+        "meta": "02",
+        "points": [
+          "Responsive, fast websites built around your needs",
+          "Smooth scroll and interaction animation",
+          "Clean code that is easy to update later"
+        ]
+      },
+      {
+        "title": "Collaboration",
+        "meta": "03",
+        "points": [
+          "Teaming up on impactful projects",
+          "Clear progress updates and room for feedback",
+          "Comfortable working with designers and developers"
+        ]
+      },
+      {
+        "title": "Design and strategy",
+        "meta": "04",
+        "points": [
+          "Creative design aligned with your brand goals",
+          "User flows planned before any screen is drawn",
+          "Clickable prototypes to test ideas early"
+        ]
+      }
+    ]
+  }
+]

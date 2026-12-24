@@ -1,0 +1,51 @@
+[
+  {
+    "heading": "Experience",
+    "items": [
+      {
+        "title": "Bangkit Academy, Cloud Computing",
+        "meta": "2024",
+        "points": [
+          "Distinction graduate of the program by Google, GoTo and Traveloka.",
+          "Focused on cloud, backend development and application deployment.",
+          "Selected for the company-based capstone with Lintasarta, working on UI/UX and website development."
+        ]
+      },
+      {
+        "title": "Head of Multimedia, Fasilkom Science Community",
+        "meta": "2024",
+        "points": [
+          "Designed publication materials and helped plan the media department’s programs.",
+          "Represented the community at an academic forum and helped run the 2024 student organization inauguration."
+        ]
+      },
+      {
+        "title": "Multimedia Staff, HMIF",
+        "meta": "2023",
+        "points": [
+          "Made Instagram templates and edited multimedia content.",
+          "Coordinated publication and documentation, and operated multimedia at Srifoton and PKKMB."
+        ]
+      }
+    ]
+  },
+  {
+    "heading": "Training",
+    "items": [
+      {
+        "title": "Google Cloud Arcade Facilitator",
+        "meta": "2025",
+        "points": [
+          "Hands-on labs and challenges across Google Cloud services, Jul – Sep."
+        ]
+      },
+      {
+        "title": "JuaraGCP Season 11",
+        "meta": "2025",
+        "points": [
+          "Cloud labs and practical challenges, Jan – Mar."
+        ]
+      }
+    ]
+  }
+]

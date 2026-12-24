@@ -1,0 +1,57 @@
+[
+  {
+    "name": "AITalentDNA Website",
+    "info": "Web, 2024",
+    "image": "/projects/aitalentdna-website.webp"
+  },
+  {
+    "name": "Hydrocare Srifoton Website",
+    "info": "Web, UI/UX, 2024",
+    "image": "/projects/hydrocare-srifoton-website.webp"
+  },
+  {
+    "name": "SIPTA, final project registration system",
+    "info": "Web, UI/UX, 2023",
+    "image": "/projects/sipta-final-project-registration-system.webp"
+  },
+  {
+    "name": "SteakGacor Website",
+    "info": "Web, UI/UX, 2023",
+    "image": "/projects/steakgacor-website.webp"
+  },
+  {
+    "name": "Al-Ta’lim Mobile Prototype",
+    "info": "UI/UX, 2023",
+    "image": "/projects/al-ta-lim-mobile-prototype.webp"
+  },
+  {
+    "name": "HealthyLife Prototype",
+    "info": "UI/UX, 2023",
+    "image": "/projects/healthylife-prototype.webp"
+  },
+  {
+    "name": "Simple Calculator",
+    "info": "Java Swing, 2023",
+    "image": "/projects/simple-calculator.webp"
+  },
+  {
+    "name": "Programming Course Prototype",
+    "info": "UI/UX, 2023",
+    "image": null
+  },
+  {
+    "name": "Laptop Recommendation by RAM and Storage",
+    "info": "Web, 2023",
+    "image": null
+  },
+  {
+    "name": "Brute Force vs Greedy",
+    "info": "Python, 2023",
+    "image": null
+  },
+  {
+    "name": "ElyTech Website",
+    "info": "Web, 2022",
+    "image": null
+  }
+]
