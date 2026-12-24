@@ -23,6 +23,7 @@ Portofolio pribadi saya sebagai web developer dan UI/UX designer, dengan intro a
 | [React 19](https://react.dev) | Membangun komponen |
 | [TypeScript 5](https://www.typescriptlang.org) | Penulisan kode dengan pengecekan tipe |
 | CSS | Gaya, layout responsif, dan sebagian animasi |
+| [Tailwind CSS](https://tailwindcss.com/) | Utility classes untuk layout dan styling komponen |
  
 ### Library dan animasi
  
@@ -82,3 +83,6 @@ Perintah lain: `npm run build` untuk build produksi, `npm start` untuk menjalank
  
 Ikon oleh [Flaticon UIcons](https://www.flaticon.com/uicons).
  
+## Referensi desain
+
+- [Programatório](https://programatorio.com/) — referensi untuk pendekatan desain web dan interaksi.
