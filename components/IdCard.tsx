@@ -78,6 +78,10 @@ export default function IdCard({ show = true }: { show?: boolean }) {
           <div className="face"><img src="/me.webp" alt="Jimmy Maulana" draggable={false} /></div>
           <strong>Jimmy Maulana</strong><span>Web developer and UI/UX designer</span>
           <span>Business Support Staff at BNI</span>
+          <div className="dl">
+            <a href="/resume-jimmy-maulana.pdf" download>Resume</a>
+            <a href="/cv-jimmy-maulana.pdf" download>CV</a>
+          </div>
           <i className="rivet" /><i className="rivet r" />
         </div>
       </div>
