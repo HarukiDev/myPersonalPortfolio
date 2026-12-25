@@ -150,17 +150,6 @@ footer .btn:hover {
 .drawer a:hover {
 	color: var(--blue);
 }
-.curtain {
-	background: var(--blue);
-}
-.loader {
-	color: #000;
-}
-.loader img {
-	filter: brightness(0);
-	position: relative;
-	z-index: 1;
-}
 .hole {
 	position: absolute;
 	top: calc(50% - 8px);
