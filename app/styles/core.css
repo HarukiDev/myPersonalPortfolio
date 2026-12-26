@@ -135,6 +135,7 @@ textarea {
 	border-radius: 14px;
 }
 .cursor {
+	visibility: hidden;
 	position: fixed;
 	left: -8px;
 	top: -8px;
