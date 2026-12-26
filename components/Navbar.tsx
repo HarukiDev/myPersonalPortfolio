@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useLenis } from "lenis/react";
 import { usePathname } from "next/navigation";
 import { nav } from "@/data/site";
+import { holdFixed, releaseFixed, releaseFixedAfterSlide } from "@/lib/holdFixed";
 import TransitionLink from "./TransitionLink";
 
 const HIDE_WHEN_OPEN = "transition-[opacity,visibility] duration-[250ms] ease-[ease] [.open_&]:invisible [.open_&]:opacity-0";
@@ -18,13 +19,18 @@ export default function Navbar() {
   const path = usePathname();
   const close = () => setOpen(false);
   // Also covers the browser back button.
-  useEffect(() => setOpen(false), [path]);
+  useEffect(() => {
+    releaseFixed();
+    setOpen(false);
+  }, [path]);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, []);
   useEffect(() => {
+    if (open) holdFixed();
+    else releaseFixedAfterSlide();
     document.body.classList.toggle("open", open);
     // Only undo our own stop, so the intro's scroll lock is left alone.
     if (open) lenis?.stop();
