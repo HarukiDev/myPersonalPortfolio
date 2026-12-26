@@ -22,9 +22,6 @@ h1 div {
 	color: inherit;
 	animation: none;
 }
-.big {
-	font-size: clamp(2.6rem, 8vw, 7rem);
-}
 .giant {
 	font:
 		700 14.5vw/1.1 Antonio,
@@ -58,9 +55,6 @@ h1 div {
 }
 .hero {
 	padding-inline: 2vw;
-}
-.sec {
-	min-height: 70svh;
 }
 .btn {
 	background: var(--blue);

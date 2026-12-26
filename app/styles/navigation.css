@@ -107,9 +107,6 @@ h1 div {
 	background: #ff3d8b;
 	transform: rotate(-2deg);
 }
-.sec h2 {
-	margin-top: 32px;
-}
 .grid {
 	display: grid;
 	grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
