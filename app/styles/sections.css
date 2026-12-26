@@ -49,31 +49,7 @@
 footer .ch:hover {
 	animation-name: pop2;
 }
-.fw {
-	position: relative;
-	height: 100svh;
-	min-height: 560px;
-	clip-path: inset(0);
-}
-.fw footer {
-	position: fixed;
-	left: 0;
-	right: 0;
-	bottom: 0;
-	height: 100svh;
-	min-height: 560px;
-	overflow: hidden;
-	padding: 90px 4vw 16px;
-	gap: 16px;
-}
-.fw footer h2 {
-	font-size: clamp(2.6rem, min(8vw, 14svh), 8rem);
-	margin: 0;
-}
-.fw .giant {
-	font-size: 14vw;
-	line-height: 1;
-}
+
 @media (prefers-reduced-motion: reduce) {
 	.hero3d {
 		height: auto;
@@ -88,28 +64,7 @@ footer .ch:hover {
 		position: static;
 	}
 }
-.here {
-	margin-left: auto;
-	margin-right: 16px;
-	display: flex;
-	align-items: center;
-	gap: 8px;
-	font-size: 15px;
-	animation: in 0.5s;
-}
-.here:before {
-	content: "";
-	width: 8px;
-	height: 8px;
-	border-radius: 50%;
-	background: var(--blue);
-}
-.drawer a[aria-current="page"] {
-	color: #000 !important;
-	background: var(--blue);
-	padding-inline: 20px !important;
-	border-radius: 16px;
-}
+
 .stage {
 	position: relative;
 	height: 70svh;

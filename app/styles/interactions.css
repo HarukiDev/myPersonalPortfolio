@@ -1,15 +1,5 @@
-/* only the close button stays while the menu is open */
-.nav > a,
-.here {
-	transition:
-		opacity 0.25s,
-		visibility 0.25s;
-}
-.open .nav > a,
-.open .here {
-	opacity: 0;
-	visibility: hidden;
-}
+
+
 /* Download buttons (resume and CV) */
 .dl a {
 	flex: 1;

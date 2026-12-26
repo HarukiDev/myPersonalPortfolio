@@ -18,7 +18,7 @@ export default function FooterName({ text }: { text: string }) {
     return () => seen.disconnect();
   }, []);
   return (
-    <div className={typed ? "giant typed" : "giant"} ref={root} aria-label={text}>
+    <div className={`giant text-center whitespace-nowrap [font:700_14vw/1_Antonio,Impact,sans-serif] ${typed ? "typed" : ""}`} ref={root} aria-label={text}>
       {[...text].map((c, i) => <span key={i} className="gl" style={{ "--i": i } as CSSProperties} aria-hidden>{c === " " ? "\u00a0" : c}</span>)}
     </div>
   );

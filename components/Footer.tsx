@@ -4,8 +4,9 @@ import FooterName from "./FooterName";
 
 export default function Footer() {
   return (
-    <div className="fw"><footer>
-      <h2>Got a project?</h2>
+    // "fw" is the hook FooterName watches.
+    <div className="fw relative h-svh min-h-[560px] [clip-path:inset(0)]"><footer className="fixed right-0 bottom-0 left-0 flex h-svh min-h-[560px] flex-col justify-between gap-4 overflow-hidden bg-(--blue) px-[4vw] pt-[90px] pb-4 text-[14px] text-black">
+      <h2 className="m-0 text-[clamp(2.6rem,min(8vw,14svh),8rem)]">Got a project?</h2>
       <div className="flex flex-wrap gap-[10vw]">
         <nav className="[display:grid]">{nav.map((n) => <TransitionLink key={n} href={n === "home" ? "/" : `/${n}`}>{n}</TransitionLink>)}</nav>
         <p>{contact.email}<br />{contact.phone}</p>

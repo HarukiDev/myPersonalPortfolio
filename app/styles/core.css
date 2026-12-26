@@ -12,16 +12,20 @@ body {
 		sans-serif;
 	overflow-x: hidden;
 }
+@layer base {
 button,
 input,
 textarea {
 	font: inherit;
 	color: inherit;
 }
+}
+@layer base {
 button {
 	background: none;
 	border: 0;
 	cursor: pointer;
+}
 }
 h1 {
 	font-size: clamp(3.5rem, 13vw, 12rem);
@@ -64,49 +68,7 @@ h1 {
 .btn:hover {
 	transform: scale(1.07);
 }
-.nav {
-	position: fixed;
-	z-index: 20;
-	top: 0;
-	left: 0;
-	right: 0;
-	margin: auto;
-	max-width: 100%;
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	padding: 20px 6vw;
-	transition: all 0.4s;
-}
-.nav img {
-	height: 40px;
-	display: block;
-}
-.nav nav {
-	display: flex;
-}
-.nav nav button {
-	position: relative;
-	padding: 8px 18px;
-}
-.nav nav span:last-child {
-	position: relative;
-}
-.pill {
-	position: absolute;
-	inset: 0;
-	background: #dfe4ff;
-	border-radius: 99px;
-}
-.stuck {
-	top: 12px;
-	max-width: 760px;
-	padding: 10px 20px;
-	border-radius: 99px;
-	background: #ffffffd9;
-	backdrop-filter: blur(12px);
-	box-shadow: 0 8px 30px #2f4bff22;
-}
+
 .progress {
 	position: absolute;
 	left: 24px;
@@ -116,10 +78,7 @@ h1 {
 	background: var(--blue);
 	transform-origin: left;
 }
-.burger,
-.drawer {
-	display: none;
-}
+
 .marquee {
 	overflow: hidden;
 	background: var(--blue);
@@ -188,33 +147,13 @@ textarea {
 	z-index: 60;
 }
 @media (max-width: 800px) {
-	.nav nav {
-		display: none;
-	}
-	.burger {
-		display: block;
-	}
+	
+	
 	.about {
 		flex-direction: column;
 	}
-	.drawer {
-		display: flex;
-		position: fixed;
-		top: 0;
-		bottom: 0;
-		right: 0;
-		width: 76vw;
-		background: var(--mist);
-		flex-direction: column;
-		justify-content: center;
-		align-items: flex-start;
-		padding: 32px;
-		gap: 12px;
-	}
-	.drawer button {
-		font-size: 2.4rem;
-		font-weight: 800;
-	}
+	
+	
 }
 @media (hover: none) {
 	.cursor {
