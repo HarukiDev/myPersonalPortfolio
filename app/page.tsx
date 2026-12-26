@@ -12,6 +12,8 @@ const steps = [
 ];
 const skills = ["UI/UX design", "Web design", "React", "Next.js", "TypeScript", "GSAP", "Google Cloud", "Back-end APIs", "Java", "Python", "Git and GitHub"];
 
+const CARD = "sticky top-[18svh] mb-[12svh] flex min-h-[56svh] origin-top flex-col justify-between rounded-[28px] border border-(--blue) bg-[#1c140c] p-[6vw]";
+
 export default async function Page() {
   const projects = (await content.projects()).filter((p) => p.image);
   const awards = await content.groups("awards");
@@ -22,7 +24,11 @@ export default async function Page() {
       <Marquee text="Lintasarta ◉ Bangkit Academy ◎ Bank Negara Indonesia (BNI)" /><Marquee text="UI design ◈ Web ◈ Cloud" reverse />
       <Work items={projects.slice(0, 8)} />
       <div className="sec"><h2 className="big">What I work with</h2><div className="chips flex flex-wrap gap-3">{skills.map((s) => <span className="row" key={s}>{s}</span>)}</div></div>
-      <div className="stack"><h2>How a project goes</h2>{steps.map(([t, d]) => <div key={t}><h3>{t}</h3><p>{d}</p></div>)}</div>
+      {/* "stack" has no styles of its own: it is the hook for the GSAP card effect. */}
+      <div className="stack px-[6vw] py-[100px] [perspective:1000px]">
+        <h2 className="mb-8">How a project goes</h2>
+        {steps.map(([t, d]) => <div key={t} className={CARD}><h3 className="text-[clamp(2.4rem,7vw,5rem)] text-(--blue)">{t}</h3><p className="max-w-[40ch] text-[1.3rem]">{d}</p></div>)}
+      </div>
       <div className="sec"><Accordions groups={awards} /></div>
     </section>
   );

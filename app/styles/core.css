@@ -28,10 +28,12 @@ h1 {
 	line-height: 0.95;
 	letter-spacing: -0.03em;
 }
-h2 {
-	font-size: clamp(2.2rem, 6vw, 5rem);
-	line-height: 1.05;
-	margin-bottom: 32px;
+@layer base {
+	h2 {
+		font-size: clamp(2.2rem, 6vw, 5rem);
+		line-height: 1.05;
+		margin-bottom: 32px;
+	}
 }
 .page {
 	position: relative;

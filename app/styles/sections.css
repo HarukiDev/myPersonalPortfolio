@@ -6,40 +6,13 @@
 	flex-direction: column;
 	justify-content: center;
 }
-.gallery h2,
-.stack h2 {
+.gallery h2 {
 	margin-bottom: 32px;
 }
 .chips .row {
 	border: 1px solid #fff4;
 	border-radius: 99px;
 	padding: 12px 24px;
-	font-size: 1.3rem;
-}
-.stack {
-	padding: 100px 6vw;
-	perspective: 1000px;
-}
-.stack > div {
-	position: sticky;
-	top: 18svh;
-	min-height: 56svh;
-	margin-bottom: 12svh;
-	padding: 6vw;
-	border-radius: 28px;
-	background: #1c140c;
-	border: 1px solid var(--blue);
-	display: flex;
-	flex-direction: column;
-	justify-content: space-between;
-	transform-origin: top;
-}
-.stack h3 {
-	font-size: clamp(2.4rem, 7vw, 5rem);
-	color: var(--blue);
-}
-.stack p {
-	max-width: 40ch;
 	font-size: 1.3rem;
 }
 .acc {
